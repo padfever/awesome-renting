@@ -2,34 +2,59 @@
 
 Any thing and every thing renters might find useful.
 
+## Machine-readable source index
+
+`index/source-index.json` is the canonical registry of jurisdictions, publishers,
+collections, primary legal documents, and official help resources. It uses a
+strict, versioned kebab-case contract defined in
+`index/source-index.schema.json`. Collections are explicit boundaries, not
+permission to crawl an entire website.
+
+Validate the registry and regenerate this README's primary-source section with:
+
+```bash
+npm ci
+npm run validate
+npm run build
+```
+
 ## Primary legal sources
 
 Official statutes and ordinances. These are distinct from the explanatory handbooks and guides below.
+This section is generated from `index/source-index.json`; edit the JSON registry instead.
 
-### Federal
+### United States of America
 
-- https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3604&num=0&edition=prelim
+#### United States Code
+
+- [Fair Housing Act — discrimination in sale or rental](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3604&num=0&edition=prelim) — 42 U.S.C. § 3604
 
 ### California
 
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1950.5.&lawCode=CIV
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1954.&lawCode=CIV
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1941.1.&lawCode=CIV
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1942.&lawCode=CIV
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=827.&lawCode=CIV
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1946.2.&lawCode=CIV
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1947.12.&lawCode=CIV
-- https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=789.3.&lawCode=CIV
+#### California Civil Code
+
+- [Habitability standards](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1941.1.&lawCode=CIV) — CIV § 1941.1
+- [Repair of dilapidations and tenant remedies](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1942.&lawCode=CIV) — CIV § 1942
+- [Just-cause termination and rent-cap exemptions](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1946.2.&lawCode=CIV) — CIV § 1946.2
+- [Residential rent increases and exemptions](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1947.12.&lawCode=CIV) — CIV § 1947.12
+- [Residential security deposits](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1950.5.&lawCode=CIV) — CIV § 1950.5
+- [Landlord entry into a dwelling unit](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1954.&lawCode=CIV) — CIV § 1954
+- [Prohibited lockouts and utility shutoffs](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=789.3.&lawCode=CIV) — CIV § 789.3
+- [Notice for changes to rental terms](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=827.&lawCode=CIV) — CIV § 827
 
 ### Oakland
 
-- https://library.municode.com/ca/oakland/codes/code_of_ordinances?nodeId=TIT8HESARE_CH8.22REREADJUST
+#### Oakland Municipal Code
+
+- [Oakland Residential Rent Adjustments and Evictions](https://library.municode.com/ca/oakland/codes/code_of_ordinances?nodeId=TIT8HESARE_CH8.22REREADJUST) — OMC § 8.22
 
 ### San Francisco
 
-- https://www.sf.gov/information--sec-372-definitions
-- https://www.sf.gov/information--sec-373-rent-limitations
-- https://www.sf.gov/information--sec-379-evictions
+#### San Francisco Administrative Code
+
+- [San Francisco Rent Ordinance — Definitions](https://www.sf.gov/information--sec-372-definitions) — SF Administrative Code § 37.2
+- [San Francisco Rent Ordinance — Rent Limitations](https://www.sf.gov/information--sec-373-rent-limitations) — SF Administrative Code § 37.3
+- [San Francisco Rent Ordinance — Evictions](https://www.sf.gov/information--sec-379-evictions) — SF Administrative Code § 37.9
 
 ## US Tenant Handbooks and Guides
 

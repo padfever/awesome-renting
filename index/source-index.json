@@ -1,0 +1,420 @@
+{
+  "$schema": "./source-index.schema.json",
+  "schema-version": 1,
+  "jurisdictions": [
+    {
+      "id": "us",
+      "parent-id": null,
+      "type": "federal",
+      "name": "United States of America",
+      "state": null,
+      "slug": "federal"
+    },
+    {
+      "id": "us-ca",
+      "parent-id": "us",
+      "type": "state",
+      "name": "California",
+      "state": "CA",
+      "slug": "ca"
+    },
+    {
+      "id": "us-ca-oakland",
+      "parent-id": "us-ca",
+      "type": "city",
+      "name": "Oakland",
+      "state": "CA",
+      "slug": "oakland"
+    },
+    {
+      "id": "us-ca-san-francisco",
+      "parent-id": "us-ca",
+      "type": "city",
+      "name": "San Francisco",
+      "state": "CA",
+      "slug": "san-francisco"
+    }
+  ],
+  "publishers": [
+    {
+      "id": "office-of-the-law-revision-counsel",
+      "name": "Office of the Law Revision Counsel",
+      "allowed-hosts": ["uscode.house.gov"]
+    },
+    {
+      "id": "california-legislative-information",
+      "name": "California Legislative Information",
+      "allowed-hosts": ["leginfo.legislature.ca.gov"]
+    },
+    {
+      "id": "city-of-oakland",
+      "name": "City of Oakland Municipal Code",
+      "allowed-hosts": ["library.municode.com"]
+    },
+    {
+      "id": "city-and-county-of-san-francisco",
+      "name": "City and County of San Francisco",
+      "allowed-hosts": ["www.sf.gov"]
+    }
+  ],
+  "collections": [
+    {
+      "id": "us-code",
+      "publisher-id": "office-of-the-law-revision-counsel",
+      "title": "United States Code",
+      "start-url": "https://uscode.house.gov/",
+      "allowed-hosts": ["uscode.house.gov"],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "california-civil-code",
+      "publisher-id": "california-legislative-information",
+      "title": "California Civil Code",
+      "start-url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
+      "allowed-hosts": ["leginfo.legislature.ca.gov"],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "oakland-municipal-code",
+      "publisher-id": "city-of-oakland",
+      "title": "Oakland Municipal Code",
+      "start-url": "https://library.municode.com/ca/oakland/codes/code_of_ordinances",
+      "allowed-hosts": ["library.municode.com"],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "san-francisco-administrative-code",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "title": "San Francisco Administrative Code",
+      "start-url": "https://www.sf.gov/departments--rent-board",
+      "allowed-hosts": ["www.sf.gov"],
+      "expansion-strategy": "explicit-documents"
+    }
+  ],
+  "documents": [
+    {
+      "id": "us-42-3604",
+      "jurisdiction-id": "us",
+      "publisher-id": "office-of-the-law-revision-counsel",
+      "collection-id": "us-code",
+      "document-type": "statute",
+      "title": "Fair Housing Act — discrimination in sale or rental",
+      "canonical-url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3604&num=0&edition=prelim",
+      "citation": {
+        "code": "42 U.S.C.",
+        "section": "3604"
+      },
+      "topics": ["fair-housing"],
+      "validity": {
+        "effective-from": "1968-04-11",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1950-5",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Residential security deposits",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1950.5.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1950.5"
+      },
+      "topics": ["security-deposits"],
+      "validity": {
+        "effective-from": "2026-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1954",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Landlord entry into a dwelling unit",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1954.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1954"
+      },
+      "topics": ["landlord-entry"],
+      "validity": {
+        "effective-from": "2019-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1941-1",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Habitability standards",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1941.1.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1941.1"
+      },
+      "topics": ["habitability"],
+      "validity": {
+        "effective-from": "2026-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1942",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Repair of dilapidations and tenant remedies",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1942.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1942"
+      },
+      "topics": ["habitability", "repairs-and-remedies"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-827",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Notice for changes to rental terms",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=827.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "827"
+      },
+      "topics": ["rental-term-changes"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1946-2",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Just-cause termination and rent-cap exemptions",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1946.2.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1946.2"
+      },
+      "topics": ["just-cause-eviction", "evictions", "rent-increases"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1947-12",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Residential rent increases and exemptions",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1947.12.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1947.12"
+      },
+      "topics": ["rent-increases", "rent-control"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-789-3",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Prohibited lockouts and utility shutoffs",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=789.3.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "789.3"
+      },
+      "topics": ["lockouts-and-utilities"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "oakland-omc-8-22",
+      "jurisdiction-id": "us-ca-oakland",
+      "publisher-id": "city-of-oakland",
+      "collection-id": "oakland-municipal-code",
+      "document-type": "ordinance",
+      "title": "Oakland Residential Rent Adjustments and Evictions",
+      "canonical-url": "https://library.municode.com/ca/oakland/codes/code_of_ordinances?nodeId=TIT8HESARE_CH8.22REREADJUST",
+      "citation": {
+        "code": "OMC",
+        "chapter": "8.22",
+        "section": "8.22"
+      },
+      "topics": ["rent-control", "rent-increases", "evictions"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-2",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Definitions",
+      "canonical-url": "https://www.sf.gov/information--sec-372-definitions",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.2"
+      },
+      "topics": ["definitions", "rent-control"],
+      "validity": {
+        "effective-from": "2024-07-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-3",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Rent Limitations",
+      "canonical-url": "https://www.sf.gov/information--sec-373-rent-limitations",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.3"
+      },
+      "topics": ["rent-control", "rent-increases"],
+      "validity": {
+        "effective-from": "2026-02-09",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-9",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Evictions",
+      "canonical-url": "https://www.sf.gov/information--sec-379-evictions",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.9"
+      },
+      "topics": ["rent-control", "evictions", "just-cause-eviction"],
+      "validity": {
+        "effective-from": "2026-02-09",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    }
+  ],
+  "help-resources": [
+    {
+      "id": "us-hud-housing-discrimination",
+      "jurisdiction-id": "us",
+      "title": "U.S. Department of Housing and Urban Development — housing discrimination",
+      "url": "https://www.hud.gov/topics/housing_discrimination",
+      "description": "Official federal information and complaint resources for housing discrimination.",
+      "official": true
+    },
+    {
+      "id": "california-courts-eviction-help",
+      "jurisdiction-id": "us-ca",
+      "title": "California Courts — eviction and housing self-help",
+      "url": "https://selfhelp.courts.ca.gov/eviction-tenant",
+      "description": "Official California Courts housing and eviction information.",
+      "official": true
+    },
+    {
+      "id": "oakland-rent-adjustment-program",
+      "jurisdiction-id": "us-ca-oakland",
+      "title": "Oakland Rent Adjustment Program",
+      "url": "https://www.oaklandca.gov/topics/rent-adjustment-program",
+      "description": "Official City of Oakland program information and contacts.",
+      "official": true
+    },
+    {
+      "id": "san-francisco-rent-board",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "title": "San Francisco Rent Board",
+      "url": "https://www.sf.gov/departments--rent-board",
+      "description": "Official San Francisco Rent Board information, forms, and contacts.",
+      "official": true
+    }
+  ]
+}
