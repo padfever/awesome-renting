@@ -62,7 +62,7 @@
         "parent-id": {
           "anyOf": [{ "$ref": "#/$defs/id" }, { "type": "null" }]
         },
-        "type": { "enum": ["federal", "state", "city"] },
+        "type": { "enum": ["federal", "state", "city", "territory", "district"] },
         "name": { "type": "string", "minLength": 1 },
         "state": {
           "anyOf": [{ "type": "string", "pattern": "^[A-Z]{2}$" }, { "type": "null" }]
@@ -132,6 +132,7 @@
           "items": {
             "enum": [
               "fair-housing",
+              "landlord-tenant",
               "security-deposits",
               "landlord-entry",
               "habitability",

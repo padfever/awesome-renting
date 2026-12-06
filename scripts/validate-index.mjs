@@ -51,10 +51,10 @@ export function validateRegistry(value) {
     const parent = jurisdiction["parent-id"] ? jurisdictions.get(jurisdiction["parent-id"]) : null;
     if (jurisdiction.type === "federal") {
       if (jurisdiction["parent-id"] !== null || jurisdiction.state !== null) fail(`Jurisdiction ${jurisdiction.id}: federal root requires null parent and state`);
-    } else if (jurisdiction.type === "state") {
-      if (parent?.type !== "federal" || !jurisdiction.state) fail(`Jurisdiction ${jurisdiction.id}: state requires a federal parent and state code`);
-    } else if (parent?.type !== "state" || parent.state !== jurisdiction.state) {
-      fail(`Jurisdiction ${jurisdiction.id}: city requires a matching state parent`);
+    } else if (["state", "territory", "district"].includes(jurisdiction.type)) {
+      if (parent?.type !== "federal" || !jurisdiction.state) fail(`Jurisdiction ${jurisdiction.id}: ${jurisdiction.type} requires a federal parent and state code`);
+    } else if (!["state", "territory", "district"].includes(parent?.type ?? "") || parent.state !== jurisdiction.state) {
+      fail(`Jurisdiction ${jurisdiction.id}: city requires a matching state, territory, or district parent`);
     }
   }
 

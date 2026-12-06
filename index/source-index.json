@@ -11,12 +11,452 @@
       "slug": "federal"
     },
     {
+      "id": "us-al",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Alabama",
+      "state": "AL",
+      "slug": "al"
+    },
+    {
+      "id": "us-ak",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Alaska",
+      "state": "AK",
+      "slug": "ak"
+    },
+    {
+      "id": "us-az",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Arizona",
+      "state": "AZ",
+      "slug": "az"
+    },
+    {
+      "id": "us-ar",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Arkansas",
+      "state": "AR",
+      "slug": "ar"
+    },
+    {
       "id": "us-ca",
       "parent-id": "us",
       "type": "state",
       "name": "California",
       "state": "CA",
       "slug": "ca"
+    },
+    {
+      "id": "us-co",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Colorado",
+      "state": "CO",
+      "slug": "co"
+    },
+    {
+      "id": "us-ct",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Connecticut",
+      "state": "CT",
+      "slug": "ct"
+    },
+    {
+      "id": "us-de",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Delaware",
+      "state": "DE",
+      "slug": "de"
+    },
+    {
+      "id": "us-dc",
+      "parent-id": "us",
+      "type": "district",
+      "name": "District of Columbia",
+      "state": "DC",
+      "slug": "dc"
+    },
+    {
+      "id": "us-fl",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Florida",
+      "state": "FL",
+      "slug": "fl"
+    },
+    {
+      "id": "us-ga",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Georgia",
+      "state": "GA",
+      "slug": "ga"
+    },
+    {
+      "id": "us-hi",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Hawaii",
+      "state": "HI",
+      "slug": "hi"
+    },
+    {
+      "id": "us-id",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Idaho",
+      "state": "ID",
+      "slug": "id"
+    },
+    {
+      "id": "us-il",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Illinois",
+      "state": "IL",
+      "slug": "il"
+    },
+    {
+      "id": "us-in",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Indiana",
+      "state": "IN",
+      "slug": "in"
+    },
+    {
+      "id": "us-ia",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Iowa",
+      "state": "IA",
+      "slug": "ia"
+    },
+    {
+      "id": "us-ks",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Kansas",
+      "state": "KS",
+      "slug": "ks"
+    },
+    {
+      "id": "us-ky",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Kentucky",
+      "state": "KY",
+      "slug": "ky"
+    },
+    {
+      "id": "us-la",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Louisiana",
+      "state": "LA",
+      "slug": "la"
+    },
+    {
+      "id": "us-me",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Maine",
+      "state": "ME",
+      "slug": "me"
+    },
+    {
+      "id": "us-md",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Maryland",
+      "state": "MD",
+      "slug": "md"
+    },
+    {
+      "id": "us-ma",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Massachusetts",
+      "state": "MA",
+      "slug": "ma"
+    },
+    {
+      "id": "us-mi",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Michigan",
+      "state": "MI",
+      "slug": "mi"
+    },
+    {
+      "id": "us-mn",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Minnesota",
+      "state": "MN",
+      "slug": "mn"
+    },
+    {
+      "id": "us-ms",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Mississippi",
+      "state": "MS",
+      "slug": "ms"
+    },
+    {
+      "id": "us-mo",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Missouri",
+      "state": "MO",
+      "slug": "mo"
+    },
+    {
+      "id": "us-mt",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Montana",
+      "state": "MT",
+      "slug": "mt"
+    },
+    {
+      "id": "us-ne",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Nebraska",
+      "state": "NE",
+      "slug": "ne"
+    },
+    {
+      "id": "us-nv",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Nevada",
+      "state": "NV",
+      "slug": "nv"
+    },
+    {
+      "id": "us-nh",
+      "parent-id": "us",
+      "type": "state",
+      "name": "New Hampshire",
+      "state": "NH",
+      "slug": "nh"
+    },
+    {
+      "id": "us-nj",
+      "parent-id": "us",
+      "type": "state",
+      "name": "New Jersey",
+      "state": "NJ",
+      "slug": "nj"
+    },
+    {
+      "id": "us-nm",
+      "parent-id": "us",
+      "type": "state",
+      "name": "New Mexico",
+      "state": "NM",
+      "slug": "nm"
+    },
+    {
+      "id": "us-ny",
+      "parent-id": "us",
+      "type": "state",
+      "name": "New York",
+      "state": "NY",
+      "slug": "ny"
+    },
+    {
+      "id": "us-nc",
+      "parent-id": "us",
+      "type": "state",
+      "name": "North Carolina",
+      "state": "NC",
+      "slug": "nc"
+    },
+    {
+      "id": "us-nd",
+      "parent-id": "us",
+      "type": "state",
+      "name": "North Dakota",
+      "state": "ND",
+      "slug": "nd"
+    },
+    {
+      "id": "us-oh",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Ohio",
+      "state": "OH",
+      "slug": "oh"
+    },
+    {
+      "id": "us-ok",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Oklahoma",
+      "state": "OK",
+      "slug": "ok"
+    },
+    {
+      "id": "us-or",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Oregon",
+      "state": "OR",
+      "slug": "or"
+    },
+    {
+      "id": "us-pa",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Pennsylvania",
+      "state": "PA",
+      "slug": "pa"
+    },
+    {
+      "id": "us-ri",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Rhode Island",
+      "state": "RI",
+      "slug": "ri"
+    },
+    {
+      "id": "us-sc",
+      "parent-id": "us",
+      "type": "state",
+      "name": "South Carolina",
+      "state": "SC",
+      "slug": "sc"
+    },
+    {
+      "id": "us-sd",
+      "parent-id": "us",
+      "type": "state",
+      "name": "South Dakota",
+      "state": "SD",
+      "slug": "sd"
+    },
+    {
+      "id": "us-tn",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Tennessee",
+      "state": "TN",
+      "slug": "tn"
+    },
+    {
+      "id": "us-tx",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Texas",
+      "state": "TX",
+      "slug": "tx"
+    },
+    {
+      "id": "us-ut",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Utah",
+      "state": "UT",
+      "slug": "ut"
+    },
+    {
+      "id": "us-vt",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Vermont",
+      "state": "VT",
+      "slug": "vt"
+    },
+    {
+      "id": "us-va",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Virginia",
+      "state": "VA",
+      "slug": "va"
+    },
+    {
+      "id": "us-wa",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Washington",
+      "state": "WA",
+      "slug": "wa"
+    },
+    {
+      "id": "us-wv",
+      "parent-id": "us",
+      "type": "state",
+      "name": "West Virginia",
+      "state": "WV",
+      "slug": "wv"
+    },
+    {
+      "id": "us-wi",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Wisconsin",
+      "state": "WI",
+      "slug": "wi"
+    },
+    {
+      "id": "us-wy",
+      "parent-id": "us",
+      "type": "state",
+      "name": "Wyoming",
+      "state": "WY",
+      "slug": "wy"
+    },
+    {
+      "id": "us-pr",
+      "parent-id": "us",
+      "type": "territory",
+      "name": "Puerto Rico",
+      "state": "PR",
+      "slug": "pr"
+    },
+    {
+      "id": "us-gu",
+      "parent-id": "us",
+      "type": "territory",
+      "name": "Guam",
+      "state": "GU",
+      "slug": "gu"
+    },
+    {
+      "id": "us-vi",
+      "parent-id": "us",
+      "type": "territory",
+      "name": "United States Virgin Islands",
+      "state": "VI",
+      "slug": "vi"
+    },
+    {
+      "id": "us-as",
+      "parent-id": "us",
+      "type": "territory",
+      "name": "American Samoa",
+      "state": "AS",
+      "slug": "as"
+    },
+    {
+      "id": "us-mp",
+      "parent-id": "us",
+      "type": "territory",
+      "name": "Northern Mariana Islands",
+      "state": "MP",
+      "slug": "mp"
     },
     {
       "id": "us-ca-oakland",
