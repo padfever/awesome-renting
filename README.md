@@ -25,36 +25,55 @@ This section is generated from `index/source-index.json`; edit the JSON registry
 
 ### United States of America
 
+#### Code of Federal Regulations
+
+- [Regulation F — validation information required in initial communications](https://www.ecfr.gov/current/title-12/chapter-X/part-1006/subpart-B/section-1006.34) — 12 C.F.R. § 1006.34
+
 #### United States Code
 
-- [Fair Housing Act — discrimination in sale or rental](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3604&num=0&edition=prelim) — 42 U.S.C. § 3604
+- [Fair Debt Collection Practices Act — false or misleading representations](https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692e.htm) — 15 U.S.C. § 1692e
+- [Fair Debt Collection Practices Act — unfair practices](https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692f.htm) — 15 U.S.C. § 1692f
+- [Fair Housing Act — discrimination in sale or rental](https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap45-subchapI-sec3604.htm) — 42 U.S.C. § 3604
 
 ### California
 
 #### California Civil Code
 
+- [Unlawful acts to influence a tenant to vacate](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1940.2.) — CIV § 1940.2
 - [Habitability standards](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1941.1.&lawCode=CIV) — CIV § 1941.1
 - [Repair of dilapidations and tenant remedies](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1942.&lawCode=CIV) — CIV § 1942
+- [Rent collection after unabated substandard conditions](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1942.4.) — CIV § 1942.4
 - [Just-cause termination and rent-cap exemptions](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1946.2.&lawCode=CIV) — CIV § 1946.2
 - [Residential rent increases and exemptions](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1947.12.&lawCode=CIV) — CIV § 1947.12
+- [Permitted forms of rent and security-deposit payment](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.3.) — CIV § 1947.3
 - [Residential security deposits](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1950.5.&lawCode=CIV) — CIV § 1950.5
+- [Application screening fees and reusable screening reports](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.6.) — CIV § 1950.6
 - [Landlord entry into a dwelling unit](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1954.&lawCode=CIV) — CIV § 1954
 - [Prohibited lockouts and utility shutoffs](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=789.3.&lawCode=CIV) — CIV § 789.3
 - [Notice for changes to rental terms](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=827.&lawCode=CIV) — CIV § 827
+
+#### California Code of Civil Procedure
+
+- [Unlawful detainer grounds and notices](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161.) — CCP § 1161
+- [Judgment and possession in unlawful-detainer proceedings](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1174.) — CCP § 1174
 
 ### Oakland
 
 #### Oakland Municipal Code
 
+- [Just Cause for Eviction Regulations](https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documents/evictions/just-cause/just-cause-for-eviction-regulations-with-0221.pdf) — Oakland Rent Adjustment Program Regulations § Just Cause
 - [Oakland Residential Rent Adjustments and Evictions](https://library.municode.com/ca/oakland/codes/code_of_ordinances?nodeId=TIT8HESARE_CH8.22REREADJUST) — OMC § 8.22
 
 ### San Francisco
 
 #### San Francisco Administrative Code
 
+- [San Francisco Rent Ordinance — Tenant Harassment](https://www.sf.gov/information/sec-3710b-tenant-harassment) — SF Administrative Code § 37.10B
+- [San Francisco Rent Ordinance — Reporting Obligations and Licensing](https://www.sf.gov/information--sec-3715-reporting-obligations-licensing) — SF Administrative Code § 37.15
 - [San Francisco Rent Ordinance — Definitions](https://www.sf.gov/information--sec-372-definitions) — SF Administrative Code § 37.2
 - [San Francisco Rent Ordinance — Rent Limitations](https://www.sf.gov/information--sec-373-rent-limitations) — SF Administrative Code § 37.3
 - [San Francisco Rent Ordinance — Evictions](https://www.sf.gov/information--sec-379-evictions) — SF Administrative Code § 37.9
+- [San Francisco Rent Ordinance — Tenant Buyout Agreements](https://www.sf.gov/information--sec-379e-tenant-buyout-agreements) — SF Administrative Code § 37.9E
 
 ## US Tenant Handbooks and Guides
 

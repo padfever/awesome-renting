@@ -142,7 +142,17 @@
               "lockouts-and-utilities",
               "rent-control",
               "evictions",
-              "definitions"
+              "definitions",
+              "debt-collection",
+              "rent-payments",
+              "application-screening",
+              "rental-fees",
+              "retaliation",
+              "tenant-remedies",
+              "unlawful-detainer",
+              "harassment",
+              "buyout-agreements",
+              "registration"
             ]
           }
         },

@@ -39,7 +39,12 @@
     {
       "id": "office-of-the-law-revision-counsel",
       "name": "Office of the Law Revision Counsel",
-      "allowed-hosts": ["uscode.house.gov"]
+      "allowed-hosts": ["uscode.house.gov", "www.govinfo.gov"]
+    },
+    {
+      "id": "national-archives-and-records-administration",
+      "name": "National Archives and Records Administration",
+      "allowed-hosts": ["www.ecfr.gov"]
     },
     {
       "id": "california-legislative-information",
@@ -49,7 +54,7 @@
     {
       "id": "city-of-oakland",
       "name": "City of Oakland Municipal Code",
-      "allowed-hosts": ["library.municode.com"]
+      "allowed-hosts": ["library.municode.com", "www.oaklandca.gov"]
     },
     {
       "id": "city-and-county-of-san-francisco",
@@ -63,7 +68,15 @@
       "publisher-id": "office-of-the-law-revision-counsel",
       "title": "United States Code",
       "start-url": "https://uscode.house.gov/",
-      "allowed-hosts": ["uscode.house.gov"],
+      "allowed-hosts": ["uscode.house.gov", "www.govinfo.gov"],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "code-of-federal-regulations",
+      "publisher-id": "national-archives-and-records-administration",
+      "title": "Code of Federal Regulations",
+      "start-url": "https://www.ecfr.gov/",
+      "allowed-hosts": ["www.ecfr.gov"],
       "expansion-strategy": "explicit-documents"
     },
     {
@@ -75,11 +88,19 @@
       "expansion-strategy": "explicit-documents"
     },
     {
+      "id": "california-code-of-civil-procedure",
+      "publisher-id": "california-legislative-information",
+      "title": "California Code of Civil Procedure",
+      "start-url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml",
+      "allowed-hosts": ["leginfo.legislature.ca.gov"],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
       "id": "oakland-municipal-code",
       "publisher-id": "city-of-oakland",
       "title": "Oakland Municipal Code",
       "start-url": "https://library.municode.com/ca/oakland/codes/code_of_ordinances",
-      "allowed-hosts": ["library.municode.com"],
+      "allowed-hosts": ["library.municode.com", "www.oaklandca.gov"],
       "expansion-strategy": "explicit-documents"
     },
     {
@@ -99,7 +120,7 @@
       "collection-id": "us-code",
       "document-type": "statute",
       "title": "Fair Housing Act — discrimination in sale or rental",
-      "canonical-url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3604&num=0&edition=prelim",
+      "canonical-url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap45-subchapI-sec3604.htm",
       "citation": {
         "code": "42 U.S.C.",
         "section": "3604"
@@ -375,6 +396,295 @@
       "topics": ["rent-control", "evictions", "just-cause-eviction"],
       "validity": {
         "effective-from": "2026-02-09",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-15-1692e",
+      "jurisdiction-id": "us",
+      "publisher-id": "office-of-the-law-revision-counsel",
+      "collection-id": "us-code",
+      "document-type": "statute",
+      "title": "Fair Debt Collection Practices Act — false or misleading representations",
+      "canonical-url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692e.htm",
+      "citation": {
+        "code": "15 U.S.C.",
+        "section": "1692e"
+      },
+      "topics": ["debt-collection", "rent-payments"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-15-1692f",
+      "jurisdiction-id": "us",
+      "publisher-id": "office-of-the-law-revision-counsel",
+      "collection-id": "us-code",
+      "document-type": "statute",
+      "title": "Fair Debt Collection Practices Act — unfair practices",
+      "canonical-url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692f.htm",
+      "citation": {
+        "code": "15 U.S.C.",
+        "section": "1692f"
+      },
+      "topics": ["debt-collection", "rent-payments"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-12-1006-34",
+      "jurisdiction-id": "us",
+      "publisher-id": "national-archives-and-records-administration",
+      "collection-id": "code-of-federal-regulations",
+      "document-type": "regulation",
+      "title": "Regulation F — validation information required in initial communications",
+      "canonical-url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1006/subpart-B/section-1006.34",
+      "citation": {
+        "code": "12 C.F.R.",
+        "section": "1006.34"
+      },
+      "topics": ["debt-collection", "rent-payments"],
+      "validity": {
+        "effective-from": "2021-11-30",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1947-3",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Permitted forms of rent and security-deposit payment",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.3.",
+      "citation": {
+        "code": "CIV",
+        "section": "1947.3"
+      },
+      "topics": ["rent-payments"],
+      "validity": {
+        "effective-from": "2025-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1950-6",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Application screening fees and reusable screening reports",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.6.",
+      "citation": {
+        "code": "CIV",
+        "section": "1950.6"
+      },
+      "topics": ["application-screening", "rental-fees"],
+      "validity": {
+        "effective-from": "2026-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1940-2",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Unlawful acts to influence a tenant to vacate",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1940.2.",
+      "citation": {
+        "code": "CIV",
+        "section": "1940.2"
+      },
+      "topics": ["retaliation", "harassment"],
+      "validity": {
+        "effective-from": "2018-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1942-4",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Rent collection after unabated substandard conditions",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1942.4.",
+      "citation": {
+        "code": "CIV",
+        "section": "1942.4"
+      },
+      "topics": ["habitability", "rent-payments", "tenant-remedies"],
+      "validity": {
+        "effective-from": "2004-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-ccp-1161",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-code-of-civil-procedure",
+      "document-type": "statute",
+      "title": "Unlawful detainer grounds and notices",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161.",
+      "citation": {
+        "code": "CCP",
+        "section": "1161"
+      },
+      "topics": ["unlawful-detainer", "evictions"],
+      "validity": {
+        "effective-from": "2025-02-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-ccp-1174",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-code-of-civil-procedure",
+      "document-type": "statute",
+      "title": "Judgment and possession in unlawful-detainer proceedings",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1174.",
+      "citation": {
+        "code": "CCP",
+        "section": "1174"
+      },
+      "topics": ["unlawful-detainer", "evictions", "tenant-remedies"],
+      "validity": {
+        "effective-from": "1994-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "oakland-just-cause-regulations",
+      "jurisdiction-id": "us-ca-oakland",
+      "publisher-id": "city-of-oakland",
+      "collection-id": "oakland-municipal-code",
+      "document-type": "regulation",
+      "title": "Just Cause for Eviction Regulations",
+      "canonical-url": "https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documents/evictions/just-cause/just-cause-for-eviction-regulations-with-0221.pdf",
+      "citation": {
+        "code": "Oakland Rent Adjustment Program Regulations",
+        "section": "Just Cause"
+      },
+      "topics": ["just-cause-eviction", "evictions"],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-10b",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Tenant Harassment",
+      "canonical-url": "https://www.sf.gov/information/sec-3710b-tenant-harassment",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.10B"
+      },
+      "topics": ["harassment", "retaliation"],
+      "validity": {
+        "effective-from": "2020-01-20",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-9e",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Tenant Buyout Agreements",
+      "canonical-url": "https://www.sf.gov/information--sec-379e-tenant-buyout-agreements",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.9E"
+      },
+      "topics": ["buyout-agreements", "evictions"],
+      "validity": {
+        "effective-from": "2026-02-09",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-15",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Reporting Obligations and Licensing",
+      "canonical-url": "https://www.sf.gov/information--sec-3715-reporting-obligations-licensing",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.15"
+      },
+      "topics": ["registration", "rental-fees"],
+      "validity": {
+        "effective-from": "2021-01-18",
         "effective-to": null
       },
       "indexing": {
