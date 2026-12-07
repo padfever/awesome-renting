@@ -33,7 +33,7 @@ This section is generated from `index/source-index.json`; edit the JSON registry
 
 - [Fair Debt Collection Practices Act — false or misleading representations](https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692e.htm) — 15 U.S.C. § 1692e
 - [Fair Debt Collection Practices Act — unfair practices](https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692f.htm) — 15 U.S.C. § 1692f
-- [Fair Housing Act — discrimination in sale or rental](https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap45-subchapI-sec3604.htm) — 42 U.S.C. § 3604
+- [Fair Housing Act — discrimination in sale or rental](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section3604&num=0&edition=prelim) — 42 U.S.C. § 3604
 
 ### Alabama
 
