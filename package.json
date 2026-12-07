@@ -1,0 +1,13 @@
+{
+  "name": "awesome-renting",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-index.mjs",
+    "build": "node scripts/render-readme.mjs && node scripts/validate-index.mjs",
+    "check": "node scripts/validate-index.mjs && node scripts/render-readme.mjs --check"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1"
+  }
+}

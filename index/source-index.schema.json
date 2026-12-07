@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "./source-index.schema.json",
+  "title": "Awesome Renting source index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "schema-version", "jurisdictions", "publishers", "collections", "documents", "help-resources"],
+  "properties": {
+    "$schema": { "const": "./source-index.schema.json" },
+    "schema-version": { "const": 1 },
+    "jurisdictions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/jurisdiction" }
+    },
+    "publishers": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/publisher" }
+    },
+    "collections": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/collection" }
+    },
+    "documents": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/document" }
+    },
+    "help-resources": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/help-resource" }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "https-url": {
+      "type": "string",
+      "pattern": "^https://",
+      "maxLength": 2048
+    },
+    "hostname": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$",
+      "maxLength": 253
+    },
+    "date": {
+      "type": ["string", "null"],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "jurisdiction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "parent-id", "type", "name", "state", "slug"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "parent-id": {
+          "anyOf": [{ "$ref": "#/$defs/id" }, { "type": "null" }]
+        },
+        "type": { "enum": ["federal", "state", "city", "territory", "district"] },
+        "name": { "type": "string", "minLength": 1 },
+        "state": {
+          "anyOf": [{ "type": "string", "pattern": "^[A-Z]{2}$" }, { "type": "null" }]
+        },
+        "slug": { "$ref": "#/$defs/id" }
+      }
+    },
+    "publisher": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "allowed-hosts"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string", "minLength": 1 },
+        "allowed-hosts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/hostname" }
+        }
+      }
+    },
+    "collection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "publisher-id", "title", "start-url", "allowed-hosts", "expansion-strategy"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "publisher-id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string", "minLength": 1 },
+        "start-url": { "$ref": "#/$defs/https-url" },
+        "allowed-hosts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/hostname" }
+        },
+        "expansion-strategy": { "const": "explicit-documents" }
+      }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "jurisdiction-id", "publisher-id", "collection-id", "document-type", "title", "canonical-url", "citation", "topics", "validity", "indexing"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "jurisdiction-id": { "$ref": "#/$defs/id" },
+        "publisher-id": { "$ref": "#/$defs/id" },
+        "collection-id": { "$ref": "#/$defs/id" },
+        "document-type": { "enum": ["statute", "ordinance", "regulation", "court-rule", "decision"] },
+        "title": { "type": "string", "minLength": 1 },
+        "canonical-url": { "$ref": "#/$defs/https-url" },
+        "citation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["code", "section"],
+          "properties": {
+            "code": { "type": "string", "minLength": 1 },
+            "chapter": { "type": "string", "minLength": 1 },
+            "section": { "type": "string", "minLength": 1 }
+          }
+        },
+        "topics": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "fair-housing",
+              "landlord-tenant",
+              "security-deposits",
+              "landlord-entry",
+              "habitability",
+              "repairs-and-remedies",
+              "rental-term-changes",
+              "just-cause-eviction",
+              "rent-increases",
+              "lockouts-and-utilities",
+              "rent-control",
+              "evictions",
+              "definitions",
+              "debt-collection",
+              "rent-payments",
+              "application-screening",
+              "rental-fees",
+              "retaliation",
+              "tenant-remedies",
+              "unlawful-detainer",
+              "harassment",
+              "buyout-agreements",
+              "registration"
+            ]
+          }
+        },
+        "validity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["effective-from", "effective-to"],
+          "properties": {
+            "effective-from": { "$ref": "#/$defs/date" },
+            "effective-to": { "$ref": "#/$defs/date" }
+          }
+        },
+        "indexing": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["enabled", "strategy"],
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "strategy": { "const": "single-document" }
+          }
+        }
+      }
+    },
+    "help-resource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "jurisdiction-id", "title", "url", "description", "official"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "jurisdiction-id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "$ref": "#/$defs/https-url" },
+        "description": { "type": "string", "minLength": 1 },
+        "official": { "const": true }
+      }
+    }
+  }
+}
