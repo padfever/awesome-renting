@@ -105,6 +105,30 @@ This section is generated from `index/source-index.json`; edit the JSON registry
 
 - [District of Columbia Landlord and Tenant](https://code.dccouncil.gov/dc/council/code/titles/42/chapters/32) — D.C. Code § 42-3201
 
+### Florida
+
+#### Florida Statutes Chapter 83
+
+- [Florida Residential Landlord Tenant Act (Chapter 83, Part II)](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/0083.html) — Fla. Stat. § ch. 83
+
+### Hawaii
+
+#### Hawaii Revised Statutes Chapter 521
+
+- [Hawaii Residential Landlord-Tenant Code](https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/) — Haw. Rev. Stat. § ch. 521
+
+### Idaho
+
+#### Idaho Code Title 55, Chapter 3
+
+- [Idaho Code Title 55, Chapter 3 (Rights and Obligations of Owners)](https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch3/) — Idaho Code § tit. 55, ch. 3
+
+### Illinois
+
+#### Illinois Compiled Statutes 765 ILCS 710
+
+- [Illinois Security Deposit Return Act](https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2202&ChapterID=62) — 765 ILCS § 710
+
 ### Indiana
 
 #### Indiana Code Title 32
@@ -141,11 +165,47 @@ This section is generated from `index/source-index.json`; edit the JSON registry
 
 - [Maine Residential Landlords and Tenants](https://www.legislature.maine.gov/legis/statutes/14/title14ch709sec0.html) — 14 M.R.S. § 6010-A
 
+### Maryland
+
+#### Maryland Code, Real Property, Title 8
+
+- [Maryland Code, Real Property Title 8 (Landlord and Tenant)](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-101&enactments=false) — Md. Code, Real Prop. § § 8-101
+
+### Massachusetts
+
+#### Massachusetts General Laws Chapter 186
+
+- [Massachusetts General Laws Chapter 186 (Estates for Years and at Will)](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186) — Mass. Gen. Laws § ch. 186
+
+### Michigan
+
+#### Michigan Compiled Laws, Act 348 of 1972
+
+- [Michigan Landlord and Tenant Relationships Act](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Act-348-of-1972) — Mich. Comp. Laws § Act 348 of 1972
+
+### Minnesota
+
+#### Minnesota Statutes Chapter 504B
+
+- [Minnesota Statutes Chapter 504B (Landlord and Tenant)](https://www.revisor.mn.gov/statutes/cite/504B) — Minn. Stat. § ch. 504B
+
+### Missouri
+
+#### Missouri Revised Statutes Chapter 441
+
+- [Missouri Revised Statutes Chapter 441 (Landlord and Tenant)](https://revisor.mo.gov/main/Home.aspx?section=441) — Mo. Rev. Stat. § ch. 441
+
 ### Montana
 
 #### Montana Code Title 70
 
 - [Montana Residential Landlord and Tenant Act of 1977](https://leg.mt.gov/bills/mca/title_0700/chapter_0240/parts_index.html) — Mont. Code Ann. § 70-24-101
+
+### Nebraska
+
+#### Nebraska Revised Statutes Chapter 76
+
+- [Nebraska Uniform Residential Landlord and Tenant Act](https://nebraskalegislature.gov/laws/statutes.php?statute=76-1401) — Neb. Rev. Stat. § § 76-1401
 
 ### Nevada
 
@@ -153,17 +213,137 @@ This section is generated from `index/source-index.json`; edit the JSON registry
 
 - [Nevada Landlord and Tenant: Dwellings](https://www.leg.state.nv.us/nrs/nrs-118a.html) — NRS § 118A.010
 
+### New Hampshire
+
+#### New Hampshire Revised Statutes Annotated Chapter 540-A
+
+- [New Hampshire RSA 540-A (Prohibited Practices and Security Deposits)](https://gc.nh.gov/rsa/html/lv/540-a/540-a-mrg.htm) — N.H. Rev. Stat. Ann. § ch. 540-A
+
+### New Jersey
+
+#### New Jersey Statutes Title 2A
+
+- [New Jersey Anti-Eviction Act](https://lis.njleg.state.nj.us/nxt/gateway.dll?f=jumplink$jumplink_x=Advanced$jumplink_xsl=querylink.xsl$jumplink_d=statutes$jumplink_q=%222A%3A18-53%22) — N.J. Stat. Ann. § § 2A:18-53
+
+### New Mexico
+
+#### New Mexico Statutes Annotated Chapter 47, Article 8
+
+- [New Mexico Uniform Owner-Resident Relations Act](https://nmonesource.com/nmos/nmsa/en/4408/1/document.do) — NMSA 1978 § § 47-8-1
+
+### New York
+
+#### New York Real Property Law Article 7
+
+- [New York Real Property Law Article 7 (Landlord and Tenant)](https://www.nysenate.gov/legislation/laws/RPP/A7) — N.Y. Real Prop. Law § art. 7
+
+### North Carolina
+
+#### North Carolina General Statutes Chapter 42
+
+- [North Carolina General Statutes Chapter 42 (Landlord and Tenant)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_42.html) — N.C. Gen. Stat. § ch. 42
+
+### North Dakota
+
+#### North Dakota Century Code Chapter 47-16
+
+- [North Dakota Century Code Chapter 47-16 (Leasing of Real Property)](https://ndlegis.gov/cencode/t47c16.pdf) — N.D. Cent. Code § ch. 47-16
+
+### Ohio
+
+#### Ohio Revised Code Chapter 5321
+
+- [Ohio Revised Code Chapter 5321 (Landlord and Tenant)](https://codes.ohio.gov/ohio-revised-code/chapter-5321) — Ohio Rev. Code § ch. 5321
+
+### Oklahoma
+
+#### Oklahoma Statutes Title 41
+
+- [Oklahoma Statutes Title 41 (Landlord and Tenant)](https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST41&level=1) — Okla. Stat. § tit. 41
+
+### Oregon
+
+#### Oregon Revised Statutes Chapter 90
+
+- [Oregon Revised Statutes Chapter 90 (Residential Landlord and Tenant)](https://www.oregonlegislature.gov/bills_laws/ors/ors090.html) — Or. Rev. Stat. § ch. 90
+
+### Rhode Island
+
+#### Rhode Island General Laws Title 34, Chapter 18
+
+- [Rhode Island Residential Landlord and Tenant Act](https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/INDEX.htm) — R.I. Gen. Laws § ch. 34-18
+
+### South Carolina
+
+#### South Carolina Code Title 27, Chapter 40
+
+- [South Carolina Residential Landlord and Tenant Act](https://www.scstatehouse.gov/code/t27c040.php) — S.C. Code § ch. 27-40
+
+### South Dakota
+
+#### South Dakota Codified Laws Chapter 43-32
+
+- [South Dakota Codified Laws Chapter 43-32 (Lease of Real Property)](https://sdlegislature.gov/api/Statutes/43-32-1.html?all=true) — S.D. Codified Laws § ch. 43-32
+
+### Texas
+
+#### Texas Property Code Chapter 92
+
+- [Texas Property Code Chapter 92 (Residential Tenancies)](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm) — Tex. Prop. Code § ch. 92
+
 ### Utah
 
 #### Utah Code Title 57
 
 - [Utah Fit Premises Act](https://le.utah.gov/xcode/Title57/Chapter22/57-22.html) — Utah Code § 57-22-1
 
+### Vermont
+
+#### Vermont Statutes Title 9, Chapter 137
+
+- [Vermont Statutes Title 9, Chapter 137 (Residential Rental Agreements)](https://legislature.vermont.gov/statutes/fullchapter/09/137) — 9 V.S.A. § ch. 137
+
+### Virginia
+
+#### Virginia Code Title 55.1, Chapter 12
+
+- [Virginia Residential Landlord and Tenant Act](https://law.lis.virginia.gov/vacode/title55.1/chapter12/) — Va. Code § § 55.1-1200
+
+### Washington
+
+#### Revised Code of Washington Chapter 59.18
+
+- [Washington Residential Landlord-Tenant Act](https://app.leg.wa.gov/rcw/default.aspx?cite=59.18) — Wash. Rev. Code § ch. 59.18
+
+### West Virginia
+
+#### West Virginia Code Chapter 37, Article 6
+
+- [West Virginia Code Chapter 37, Article 6 (Landlord and Tenant)](https://code.wvlegislature.gov/37-6/) — W. Va. Code § ch. 37, art. 6
+
+### Wisconsin
+
+#### Wisconsin Statutes Chapter 704
+
+- [Wisconsin Statutes Chapter 704 (Landlord and Tenant)](https://docs.legis.wisconsin.gov/statutes/statutes/704) — Wis. Stat. § ch. 704
+
 ### Wyoming
 
 #### Wyoming Statutes Title 1
 
 - [Wyoming Landlord and Tenant](https://wyoleg.gov/statutes/compress/title01.pdf) — Wyo. Stat. § 1-21-1001
+
+### Guam
+
+#### Guam Code Annotated Title 21, Chapter 48
+
+- [Guam Landlord and Tenant Rental Act of 2018](https://col.guamcourts.gov/sites/default/files/21gc048_Q.pdf) — 21 GCA § ch. 48
+
+### Northern Mariana Islands
+
+#### CNMI Commonwealth Code, Removal of Tenants
+
+- [CNMI Commonwealth Code — Removal of Tenants](https://cnmilaw.gov/commonwealth-code/2233) — Commonwealth Code § § 40201
 
 ### Oakland
 

@@ -642,6 +642,228 @@
       "allowed-hosts": [
         "wyoleg.gov"
       ]
+    },
+    {
+      "id": "florida-legislature",
+      "name": "Florida Legislature",
+      "allowed-hosts": [
+        "www.leg.state.fl.us",
+        "leg.state.fl.us"
+      ]
+    },
+    {
+      "id": "hawaii-legislature",
+      "name": "Hawaii State Legislature",
+      "allowed-hosts": [
+        "www.capitol.hawaii.gov",
+        "capitol.hawaii.gov"
+      ]
+    },
+    {
+      "id": "idaho-legislature",
+      "name": "Idaho Legislature",
+      "allowed-hosts": [
+        "legislature.idaho.gov"
+      ]
+    },
+    {
+      "id": "illinois-general-assembly",
+      "name": "Illinois General Assembly",
+      "allowed-hosts": [
+        "www.ilga.gov",
+        "ilga.gov"
+      ]
+    },
+    {
+      "id": "maryland-general-assembly",
+      "name": "Maryland General Assembly",
+      "allowed-hosts": [
+        "mgaleg.maryland.gov"
+      ]
+    },
+    {
+      "id": "massachusetts-general-court",
+      "name": "Massachusetts General Court",
+      "allowed-hosts": [
+        "malegislature.gov"
+      ]
+    },
+    {
+      "id": "michigan-legislature",
+      "name": "Michigan Legislature",
+      "allowed-hosts": [
+        "www.legislature.mi.gov",
+        "legislature.mi.gov"
+      ]
+    },
+    {
+      "id": "minnesota-revisor",
+      "name": "Minnesota Revisor of Statutes",
+      "allowed-hosts": [
+        "www.revisor.mn.gov",
+        "revisor.mn.gov"
+      ]
+    },
+    {
+      "id": "missouri-revisor",
+      "name": "Missouri Revisor of Statutes",
+      "allowed-hosts": [
+        "revisor.mo.gov"
+      ]
+    },
+    {
+      "id": "nebraska-legislature",
+      "name": "Nebraska Legislature",
+      "allowed-hosts": [
+        "nebraskalegislature.gov"
+      ]
+    },
+    {
+      "id": "new-hampshire-general-court",
+      "name": "New Hampshire General Court",
+      "allowed-hosts": [
+        "gc.nh.gov"
+      ]
+    },
+    {
+      "id": "new-jersey-legislature",
+      "name": "New Jersey Legislature",
+      "allowed-hosts": [
+        "lis.njleg.state.nj.us",
+        "njleg.state.nj.us"
+      ]
+    },
+    {
+      "id": "new-mexico-compilation-commission",
+      "name": "New Mexico Compilation Commission",
+      "allowed-hosts": [
+        "nmonesource.com"
+      ]
+    },
+    {
+      "id": "new-york-state-senate",
+      "name": "New York State Senate",
+      "allowed-hosts": [
+        "www.nysenate.gov",
+        "nysenate.gov"
+      ]
+    },
+    {
+      "id": "north-carolina-general-assembly",
+      "name": "North Carolina General Assembly",
+      "allowed-hosts": [
+        "www.ncleg.gov",
+        "ncleg.gov"
+      ]
+    },
+    {
+      "id": "north-dakota-legislative-branch",
+      "name": "North Dakota Legislative Branch",
+      "allowed-hosts": [
+        "ndlegis.gov"
+      ]
+    },
+    {
+      "id": "ohio-legislative-service-commission",
+      "name": "Ohio Legislative Service Commission",
+      "allowed-hosts": [
+        "codes.ohio.gov"
+      ]
+    },
+    {
+      "id": "oklahoma-state-courts-network",
+      "name": "Oklahoma State Courts Network",
+      "allowed-hosts": [
+        "www.oscn.net",
+        "oscn.net"
+      ]
+    },
+    {
+      "id": "oregon-legislative-counsel",
+      "name": "Oregon Legislative Counsel",
+      "allowed-hosts": [
+        "www.oregonlegislature.gov",
+        "oregonlegislature.gov"
+      ]
+    },
+    {
+      "id": "rhode-island-general-assembly",
+      "name": "Rhode Island General Assembly",
+      "allowed-hosts": [
+        "webserver.rilegislature.gov",
+        "rilegislature.gov"
+      ]
+    },
+    {
+      "id": "south-carolina-legislature",
+      "name": "South Carolina Legislature",
+      "allowed-hosts": [
+        "www.scstatehouse.gov",
+        "scstatehouse.gov"
+      ]
+    },
+    {
+      "id": "south-dakota-legislature",
+      "name": "South Dakota Legislature",
+      "allowed-hosts": [
+        "sdlegislature.gov"
+      ]
+    },
+    {
+      "id": "texas-legislature",
+      "name": "Texas Legislature",
+      "allowed-hosts": [
+        "statutes.capitol.texas.gov"
+      ]
+    },
+    {
+      "id": "vermont-general-assembly",
+      "name": "Vermont General Assembly",
+      "allowed-hosts": [
+        "legislature.vermont.gov"
+      ]
+    },
+    {
+      "id": "virginia-legislative-information-system",
+      "name": "Virginia Legislative Information System",
+      "allowed-hosts": [
+        "law.lis.virginia.gov"
+      ]
+    },
+    {
+      "id": "washington-state-legislature",
+      "name": "Washington State Legislature",
+      "allowed-hosts": [
+        "app.leg.wa.gov"
+      ]
+    },
+    {
+      "id": "west-virginia-legislature",
+      "name": "West Virginia Legislature",
+      "allowed-hosts": [
+        "code.wvlegislature.gov"
+      ]
+    },
+    {
+      "id": "wisconsin-legislature",
+      "name": "Wisconsin Legislature",
+      "allowed-hosts": [
+        "docs.legis.wisconsin.gov"
+      ]
+    },
+    {
+      "id": "guam-compiler-of-laws",
+      "name": "Guam Compiler of Laws",
+      "allowed-hosts": [
+        "col.guamcourts.gov"
+      ]
+    },
+    {
+      "id": "cnmi-law-revision-commission",
+      "name": "CNMI Law Revision Commission",
+      "allowed-hosts": [
+        "cnmilaw.gov"
+      ]
     }
   ],
   "collections": [
@@ -887,9 +1109,396 @@
         "wyoleg.gov"
       ],
       "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "florida-statutes-chapter-83",
+      "publisher-id": "florida-legislature",
+      "title": "Florida Statutes Chapter 83",
+      "start-url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/0083.html",
+      "allowed-hosts": [
+        "www.leg.state.fl.us",
+        "leg.state.fl.us"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "hawaii-revised-statutes-chapter-521",
+      "publisher-id": "hawaii-legislature",
+      "title": "Hawaii Revised Statutes Chapter 521",
+      "start-url": "https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/",
+      "allowed-hosts": [
+        "www.capitol.hawaii.gov",
+        "capitol.hawaii.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "idaho-code-title-55-chapter-3",
+      "publisher-id": "idaho-legislature",
+      "title": "Idaho Code Title 55, Chapter 3",
+      "start-url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch3/",
+      "allowed-hosts": [
+        "legislature.idaho.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "illinois-compiled-statutes-765-ilcs-710",
+      "publisher-id": "illinois-general-assembly",
+      "title": "Illinois Compiled Statutes 765 ILCS 710",
+      "start-url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2202&ChapterID=62",
+      "allowed-hosts": [
+        "www.ilga.gov",
+        "ilga.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "maryland-code-real-property-title-8",
+      "publisher-id": "maryland-general-assembly",
+      "title": "Maryland Code, Real Property, Title 8",
+      "start-url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-101&enactments=false",
+      "allowed-hosts": [
+        "mgaleg.maryland.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "massachusetts-general-laws-chapter-186",
+      "publisher-id": "massachusetts-general-court",
+      "title": "Massachusetts General Laws Chapter 186",
+      "start-url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186",
+      "allowed-hosts": [
+        "malegislature.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "michigan-compiled-laws-act-348-of-1972",
+      "publisher-id": "michigan-legislature",
+      "title": "Michigan Compiled Laws, Act 348 of 1972",
+      "start-url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Act-348-of-1972",
+      "allowed-hosts": [
+        "www.legislature.mi.gov",
+        "legislature.mi.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "minnesota-statutes-chapter-504b",
+      "publisher-id": "minnesota-revisor",
+      "title": "Minnesota Statutes Chapter 504B",
+      "start-url": "https://www.revisor.mn.gov/statutes/cite/504B",
+      "allowed-hosts": [
+        "www.revisor.mn.gov",
+        "revisor.mn.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "missouri-revised-statutes-chapter-441",
+      "publisher-id": "missouri-revisor",
+      "title": "Missouri Revised Statutes Chapter 441",
+      "start-url": "https://revisor.mo.gov/main/Home.aspx?section=441",
+      "allowed-hosts": [
+        "revisor.mo.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "nebraska-revised-statutes-chapter-76",
+      "publisher-id": "nebraska-legislature",
+      "title": "Nebraska Revised Statutes Chapter 76",
+      "start-url": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1401",
+      "allowed-hosts": [
+        "nebraskalegislature.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "new-hampshire-rsa-540-a",
+      "publisher-id": "new-hampshire-general-court",
+      "title": "New Hampshire Revised Statutes Annotated Chapter 540-A",
+      "start-url": "https://gc.nh.gov/rsa/html/lv/540-a/540-a-mrg.htm",
+      "allowed-hosts": [
+        "gc.nh.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "new-jersey-statutes-title-2a",
+      "publisher-id": "new-jersey-legislature",
+      "title": "New Jersey Statutes Title 2A",
+      "start-url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=jumplink$jumplink_x=Advanced$jumplink_xsl=querylink.xsl$jumplink_d=statutes$jumplink_q=%222A%3A18-53%22",
+      "allowed-hosts": [
+        "lis.njleg.state.nj.us",
+        "njleg.state.nj.us"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "new-mexico-statutes-chapter-47-article-8",
+      "publisher-id": "new-mexico-compilation-commission",
+      "title": "New Mexico Statutes Annotated Chapter 47, Article 8",
+      "start-url": "https://nmonesource.com/nmos/nmsa/en/4408/1/document.do",
+      "allowed-hosts": [
+        "nmonesource.com"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "new-york-real-property-law-article-7",
+      "publisher-id": "new-york-state-senate",
+      "title": "New York Real Property Law Article 7",
+      "start-url": "https://www.nysenate.gov/legislation/laws/RPP/A7",
+      "allowed-hosts": [
+        "www.nysenate.gov",
+        "nysenate.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "north-carolina-general-statutes-chapter-42",
+      "publisher-id": "north-carolina-general-assembly",
+      "title": "North Carolina General Statutes Chapter 42",
+      "start-url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_42.html",
+      "allowed-hosts": [
+        "www.ncleg.gov",
+        "ncleg.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "north-dakota-century-code-chapter-47-16",
+      "publisher-id": "north-dakota-legislative-branch",
+      "title": "North Dakota Century Code Chapter 47-16",
+      "start-url": "https://ndlegis.gov/cencode/t47c16.pdf",
+      "allowed-hosts": [
+        "ndlegis.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "ohio-revised-code-chapter-5321",
+      "publisher-id": "ohio-legislative-service-commission",
+      "title": "Ohio Revised Code Chapter 5321",
+      "start-url": "https://codes.ohio.gov/ohio-revised-code/chapter-5321",
+      "allowed-hosts": [
+        "codes.ohio.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "oklahoma-statutes-title-41",
+      "publisher-id": "oklahoma-state-courts-network",
+      "title": "Oklahoma Statutes Title 41",
+      "start-url": "https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST41&level=1",
+      "allowed-hosts": [
+        "www.oscn.net",
+        "oscn.net"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "oregon-revised-statutes-chapter-90",
+      "publisher-id": "oregon-legislative-counsel",
+      "title": "Oregon Revised Statutes Chapter 90",
+      "start-url": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html",
+      "allowed-hosts": [
+        "www.oregonlegislature.gov",
+        "oregonlegislature.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "rhode-island-general-laws-title-34-chapter-18",
+      "publisher-id": "rhode-island-general-assembly",
+      "title": "Rhode Island General Laws Title 34, Chapter 18",
+      "start-url": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/INDEX.htm",
+      "allowed-hosts": [
+        "webserver.rilegislature.gov",
+        "rilegislature.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "south-carolina-code-title-27-chapter-40",
+      "publisher-id": "south-carolina-legislature",
+      "title": "South Carolina Code Title 27, Chapter 40",
+      "start-url": "https://www.scstatehouse.gov/code/t27c040.php",
+      "allowed-hosts": [
+        "www.scstatehouse.gov",
+        "scstatehouse.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "south-dakota-codified-laws-chapter-43-32",
+      "publisher-id": "south-dakota-legislature",
+      "title": "South Dakota Codified Laws Chapter 43-32",
+      "start-url": "https://sdlegislature.gov/api/Statutes/43-32-1.html?all=true",
+      "allowed-hosts": [
+        "sdlegislature.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "texas-property-code-chapter-92",
+      "publisher-id": "texas-legislature",
+      "title": "Texas Property Code Chapter 92",
+      "start-url": "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm",
+      "allowed-hosts": [
+        "statutes.capitol.texas.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "vermont-statutes-title-9-chapter-137",
+      "publisher-id": "vermont-general-assembly",
+      "title": "Vermont Statutes Title 9, Chapter 137",
+      "start-url": "https://legislature.vermont.gov/statutes/fullchapter/09/137",
+      "allowed-hosts": [
+        "legislature.vermont.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "virginia-code-title-55-1-chapter-12",
+      "publisher-id": "virginia-legislative-information-system",
+      "title": "Virginia Code Title 55.1, Chapter 12",
+      "start-url": "https://law.lis.virginia.gov/vacode/title55.1/chapter12/",
+      "allowed-hosts": [
+        "law.lis.virginia.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "washington-revised-code-chapter-59-18",
+      "publisher-id": "washington-state-legislature",
+      "title": "Revised Code of Washington Chapter 59.18",
+      "start-url": "https://app.leg.wa.gov/rcw/default.aspx?cite=59.18",
+      "allowed-hosts": [
+        "app.leg.wa.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "west-virginia-code-chapter-37-article-6",
+      "publisher-id": "west-virginia-legislature",
+      "title": "West Virginia Code Chapter 37, Article 6",
+      "start-url": "https://code.wvlegislature.gov/37-6/",
+      "allowed-hosts": [
+        "code.wvlegislature.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "wisconsin-statutes-chapter-704",
+      "publisher-id": "wisconsin-legislature",
+      "title": "Wisconsin Statutes Chapter 704",
+      "start-url": "https://docs.legis.wisconsin.gov/statutes/statutes/704",
+      "allowed-hosts": [
+        "docs.legis.wisconsin.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "guam-code-annotated-title-21-chapter-48",
+      "publisher-id": "guam-compiler-of-laws",
+      "title": "Guam Code Annotated Title 21, Chapter 48",
+      "start-url": "https://col.guamcourts.gov/sites/default/files/21gc048_Q.pdf",
+      "allowed-hosts": [
+        "col.guamcourts.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
+    },
+    {
+      "id": "cnmi-commonwealth-code-removal-of-tenants",
+      "publisher-id": "cnmi-law-revision-commission",
+      "title": "CNMI Commonwealth Code, Removal of Tenants",
+      "start-url": "https://cnmilaw.gov/commonwealth-code/2233",
+      "allowed-hosts": [
+        "cnmilaw.gov"
+      ],
+      "expansion-strategy": "explicit-documents"
     }
   ],
   "documents": [
+    {
+      "id": "us-12-1006-34",
+      "jurisdiction-id": "us",
+      "publisher-id": "national-archives-and-records-administration",
+      "collection-id": "code-of-federal-regulations",
+      "document-type": "regulation",
+      "title": "Regulation F — validation information required in initial communications",
+      "canonical-url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1006/subpart-B/section-1006.34",
+      "citation": {
+        "code": "12 C.F.R.",
+        "section": "1006.34"
+      },
+      "topics": [
+        "debt-collection",
+        "rent-payments"
+      ],
+      "validity": {
+        "effective-from": "2021-11-30",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-15-1692e",
+      "jurisdiction-id": "us",
+      "publisher-id": "office-of-the-law-revision-counsel",
+      "collection-id": "us-code",
+      "document-type": "statute",
+      "title": "Fair Debt Collection Practices Act — false or misleading representations",
+      "canonical-url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692e.htm",
+      "citation": {
+        "code": "15 U.S.C.",
+        "section": "1692e"
+      },
+      "topics": [
+        "debt-collection",
+        "rent-payments"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-15-1692f",
+      "jurisdiction-id": "us",
+      "publisher-id": "office-of-the-law-revision-counsel",
+      "collection-id": "us-code",
+      "document-type": "statute",
+      "title": "Fair Debt Collection Practices Act — unfair practices",
+      "canonical-url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692f.htm",
+      "citation": {
+        "code": "15 U.S.C.",
+        "section": "1692f"
+      },
+      "topics": [
+        "debt-collection",
+        "rent-payments"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
     {
       "id": "us-42-3604",
       "jurisdiction-id": "us",
@@ -915,22 +1524,22 @@
       }
     },
     {
-      "id": "ca-civ-1950-5",
-      "jurisdiction-id": "us-ca",
-      "publisher-id": "california-legislative-information",
-      "collection-id": "california-civil-code",
+      "id": "ak-stat-34-03-010",
+      "jurisdiction-id": "us-ak",
+      "publisher-id": "alaska-legislature",
+      "collection-id": "alaska-statutes-title-34",
       "document-type": "statute",
-      "title": "Residential security deposits",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1950.5.&lawCode=CIV",
+      "title": "Alaska Uniform Residential Landlord and Tenant Act",
+      "canonical-url": "https://www.akleg.gov/basis/statutes.asp?title=34",
       "citation": {
-        "code": "CIV",
-        "section": "1950.5"
+        "code": "Alaska Stat.",
+        "section": "34.03.010"
       },
       "topics": [
-        "security-deposits"
+        "landlord-tenant"
       ],
       "validity": {
-        "effective-from": "2026-01-01",
+        "effective-from": null,
         "effective-to": null
       },
       "indexing": {
@@ -939,22 +1548,146 @@
       }
     },
     {
-      "id": "ca-civ-1954",
+      "id": "al-code-35-9a-101",
+      "jurisdiction-id": "us-al",
+      "publisher-id": "alabama-legislature",
+      "collection-id": "alabama-code-title-35",
+      "document-type": "statute",
+      "title": "Alabama Uniform Residential Landlord and Tenant Act",
+      "canonical-url": "https://alison.legislature.state.al.us/code-of-alabama?section=35-9A-101",
+      "citation": {
+        "code": "Ala. Code",
+        "section": "35-9A-101"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ar-code-18-17-101",
+      "jurisdiction-id": "us-ar",
+      "publisher-id": "arkansas-legislature",
+      "collection-id": "arkansas-code-title-18",
+      "document-type": "statute",
+      "title": "Arkansas Residential Landlord-Tenant Act of 2007",
+      "canonical-url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2007%2FPublic%2FACT1004.pdf",
+      "citation": {
+        "code": "Ark. Code Ann.",
+        "section": "18-17-101"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "az-rev-stat-33-1301",
+      "jurisdiction-id": "us-az",
+      "publisher-id": "arizona-legislature",
+      "collection-id": "arizona-revised-statutes-title-33",
+      "document-type": "statute",
+      "title": "Arizona Residential Landlord and Tenant Act",
+      "canonical-url": "https://www.azleg.gov/arstitle/",
+      "citation": {
+        "code": "A.R.S.",
+        "section": "33-1301"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-ccp-1161",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-code-of-civil-procedure",
+      "document-type": "statute",
+      "title": "Unlawful detainer grounds and notices",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161.",
+      "citation": {
+        "code": "CCP",
+        "section": "1161"
+      },
+      "topics": [
+        "unlawful-detainer",
+        "evictions"
+      ],
+      "validity": {
+        "effective-from": "2025-02-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-ccp-1174",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-code-of-civil-procedure",
+      "document-type": "statute",
+      "title": "Judgment and possession in unlawful-detainer proceedings",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1174.",
+      "citation": {
+        "code": "CCP",
+        "section": "1174"
+      },
+      "topics": [
+        "unlawful-detainer",
+        "evictions",
+        "tenant-remedies"
+      ],
+      "validity": {
+        "effective-from": "1994-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1940-2",
       "jurisdiction-id": "us-ca",
       "publisher-id": "california-legislative-information",
       "collection-id": "california-civil-code",
       "document-type": "statute",
-      "title": "Landlord entry into a dwelling unit",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1954.&lawCode=CIV",
+      "title": "Unlawful acts to influence a tenant to vacate",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1940.2.",
       "citation": {
         "code": "CIV",
-        "section": "1954"
+        "section": "1940.2"
       },
       "topics": [
-        "landlord-entry"
+        "retaliation",
+        "harassment"
       ],
       "validity": {
-        "effective-from": "2019-01-01",
+        "effective-from": "2018-01-01",
         "effective-to": null
       },
       "indexing": {
@@ -1012,22 +1745,24 @@
       }
     },
     {
-      "id": "ca-civ-827",
+      "id": "ca-civ-1942-4",
       "jurisdiction-id": "us-ca",
       "publisher-id": "california-legislative-information",
       "collection-id": "california-civil-code",
       "document-type": "statute",
-      "title": "Notice for changes to rental terms",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=827.&lawCode=CIV",
+      "title": "Rent collection after unabated substandard conditions",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1942.4.",
       "citation": {
         "code": "CIV",
-        "section": "827"
+        "section": "1942.4"
       },
       "topics": [
-        "rental-term-changes"
+        "habitability",
+        "rent-payments",
+        "tenant-remedies"
       ],
       "validity": {
-        "effective-from": null,
+        "effective-from": "2004-01-01",
         "effective-to": null
       },
       "indexing": {
@@ -1087,6 +1822,103 @@
       }
     },
     {
+      "id": "ca-civ-1947-3",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Permitted forms of rent and security-deposit payment",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.3.",
+      "citation": {
+        "code": "CIV",
+        "section": "1947.3"
+      },
+      "topics": [
+        "rent-payments"
+      ],
+      "validity": {
+        "effective-from": "2025-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1950-5",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Residential security deposits",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1950.5.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1950.5"
+      },
+      "topics": [
+        "security-deposits"
+      ],
+      "validity": {
+        "effective-from": "2026-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1950-6",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Application screening fees and reusable screening reports",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.6.",
+      "citation": {
+        "code": "CIV",
+        "section": "1950.6"
+      },
+      "topics": [
+        "application-screening",
+        "rental-fees"
+      ],
+      "validity": {
+        "effective-from": "2026-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-1954",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Landlord entry into a dwelling unit",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1954.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "1954"
+      },
+      "topics": [
+        "landlord-entry"
+      ],
+      "validity": {
+        "effective-from": "2019-01-01",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
       "id": "ca-civ-789-3",
       "jurisdiction-id": "us-ca",
       "publisher-id": "california-legislative-information",
@@ -1100,6 +1932,55 @@
       },
       "topics": [
         "lockouts-and-utilities"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "ca-civ-827",
+      "jurisdiction-id": "us-ca",
+      "publisher-id": "california-legislative-information",
+      "collection-id": "california-civil-code",
+      "document-type": "statute",
+      "title": "Notice for changes to rental terms",
+      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=827.&lawCode=CIV",
+      "citation": {
+        "code": "CIV",
+        "section": "827"
+      },
+      "topics": [
+        "rental-term-changes"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "oakland-just-cause-regulations",
+      "jurisdiction-id": "us-ca-oakland",
+      "publisher-id": "city-of-oakland",
+      "collection-id": "oakland-municipal-code",
+      "document-type": "regulation",
+      "title": "Just Cause for Eviction Regulations",
+      "canonical-url": "https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documents/evictions/just-cause/just-cause-for-eviction-regulations-with-0221.pdf",
+      "citation": {
+        "code": "Oakland Rent Adjustment Program Regulations",
+        "section": "Just Cause"
+      },
+      "topics": [
+        "just-cause-eviction",
+        "evictions"
       ],
       "validity": {
         "effective-from": null,
@@ -1130,6 +2011,58 @@
       ],
       "validity": {
         "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-10b",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Tenant Harassment",
+      "canonical-url": "https://www.sf.gov/information/sec-3710b-tenant-harassment",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.10B"
+      },
+      "topics": [
+        "harassment",
+        "retaliation"
+      ],
+      "validity": {
+        "effective-from": "2020-01-20",
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "sf-admin-37-15",
+      "jurisdiction-id": "us-ca-san-francisco",
+      "publisher-id": "city-and-county-of-san-francisco",
+      "collection-id": "san-francisco-administrative-code",
+      "document-type": "ordinance",
+      "title": "San Francisco Rent Ordinance — Reporting Obligations and Licensing",
+      "canonical-url": "https://www.sf.gov/information--sec-3715-reporting-obligations-licensing",
+      "citation": {
+        "code": "SF Administrative Code",
+        "chapter": "37",
+        "section": "37.15"
+      },
+      "topics": [
+        "registration",
+        "rental-fees"
+      ],
+      "validity": {
+        "effective-from": "2021-01-18",
         "effective-to": null
       },
       "indexing": {
@@ -1217,283 +2150,6 @@
       }
     },
     {
-      "id": "us-15-1692e",
-      "jurisdiction-id": "us",
-      "publisher-id": "office-of-the-law-revision-counsel",
-      "collection-id": "us-code",
-      "document-type": "statute",
-      "title": "Fair Debt Collection Practices Act — false or misleading representations",
-      "canonical-url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692e.htm",
-      "citation": {
-        "code": "15 U.S.C.",
-        "section": "1692e"
-      },
-      "topics": [
-        "debt-collection",
-        "rent-payments"
-      ],
-      "validity": {
-        "effective-from": null,
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "us-15-1692f",
-      "jurisdiction-id": "us",
-      "publisher-id": "office-of-the-law-revision-counsel",
-      "collection-id": "us-code",
-      "document-type": "statute",
-      "title": "Fair Debt Collection Practices Act — unfair practices",
-      "canonical-url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap41-subchapV-sec1692f.htm",
-      "citation": {
-        "code": "15 U.S.C.",
-        "section": "1692f"
-      },
-      "topics": [
-        "debt-collection",
-        "rent-payments"
-      ],
-      "validity": {
-        "effective-from": null,
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "us-12-1006-34",
-      "jurisdiction-id": "us",
-      "publisher-id": "national-archives-and-records-administration",
-      "collection-id": "code-of-federal-regulations",
-      "document-type": "regulation",
-      "title": "Regulation F — validation information required in initial communications",
-      "canonical-url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1006/subpart-B/section-1006.34",
-      "citation": {
-        "code": "12 C.F.R.",
-        "section": "1006.34"
-      },
-      "topics": [
-        "debt-collection",
-        "rent-payments"
-      ],
-      "validity": {
-        "effective-from": "2021-11-30",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ca-civ-1947-3",
-      "jurisdiction-id": "us-ca",
-      "publisher-id": "california-legislative-information",
-      "collection-id": "california-civil-code",
-      "document-type": "statute",
-      "title": "Permitted forms of rent and security-deposit payment",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.3.",
-      "citation": {
-        "code": "CIV",
-        "section": "1947.3"
-      },
-      "topics": [
-        "rent-payments"
-      ],
-      "validity": {
-        "effective-from": "2025-01-01",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ca-civ-1950-6",
-      "jurisdiction-id": "us-ca",
-      "publisher-id": "california-legislative-information",
-      "collection-id": "california-civil-code",
-      "document-type": "statute",
-      "title": "Application screening fees and reusable screening reports",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.6.",
-      "citation": {
-        "code": "CIV",
-        "section": "1950.6"
-      },
-      "topics": [
-        "application-screening",
-        "rental-fees"
-      ],
-      "validity": {
-        "effective-from": "2026-01-01",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ca-civ-1940-2",
-      "jurisdiction-id": "us-ca",
-      "publisher-id": "california-legislative-information",
-      "collection-id": "california-civil-code",
-      "document-type": "statute",
-      "title": "Unlawful acts to influence a tenant to vacate",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1940.2.",
-      "citation": {
-        "code": "CIV",
-        "section": "1940.2"
-      },
-      "topics": [
-        "retaliation",
-        "harassment"
-      ],
-      "validity": {
-        "effective-from": "2018-01-01",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ca-civ-1942-4",
-      "jurisdiction-id": "us-ca",
-      "publisher-id": "california-legislative-information",
-      "collection-id": "california-civil-code",
-      "document-type": "statute",
-      "title": "Rent collection after unabated substandard conditions",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1942.4.",
-      "citation": {
-        "code": "CIV",
-        "section": "1942.4"
-      },
-      "topics": [
-        "habitability",
-        "rent-payments",
-        "tenant-remedies"
-      ],
-      "validity": {
-        "effective-from": "2004-01-01",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ca-ccp-1161",
-      "jurisdiction-id": "us-ca",
-      "publisher-id": "california-legislative-information",
-      "collection-id": "california-code-of-civil-procedure",
-      "document-type": "statute",
-      "title": "Unlawful detainer grounds and notices",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1161.",
-      "citation": {
-        "code": "CCP",
-        "section": "1161"
-      },
-      "topics": [
-        "unlawful-detainer",
-        "evictions"
-      ],
-      "validity": {
-        "effective-from": "2025-02-01",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ca-ccp-1174",
-      "jurisdiction-id": "us-ca",
-      "publisher-id": "california-legislative-information",
-      "collection-id": "california-code-of-civil-procedure",
-      "document-type": "statute",
-      "title": "Judgment and possession in unlawful-detainer proceedings",
-      "canonical-url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1174.",
-      "citation": {
-        "code": "CCP",
-        "section": "1174"
-      },
-      "topics": [
-        "unlawful-detainer",
-        "evictions",
-        "tenant-remedies"
-      ],
-      "validity": {
-        "effective-from": "1994-01-01",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "oakland-just-cause-regulations",
-      "jurisdiction-id": "us-ca-oakland",
-      "publisher-id": "city-of-oakland",
-      "collection-id": "oakland-municipal-code",
-      "document-type": "regulation",
-      "title": "Just Cause for Eviction Regulations",
-      "canonical-url": "https://www.oaklandca.gov/files/assets/city/v/1/housing-comm-dev/documents/evictions/just-cause/just-cause-for-eviction-regulations-with-0221.pdf",
-      "citation": {
-        "code": "Oakland Rent Adjustment Program Regulations",
-        "section": "Just Cause"
-      },
-      "topics": [
-        "just-cause-eviction",
-        "evictions"
-      ],
-      "validity": {
-        "effective-from": null,
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "sf-admin-37-10b",
-      "jurisdiction-id": "us-ca-san-francisco",
-      "publisher-id": "city-and-county-of-san-francisco",
-      "collection-id": "san-francisco-administrative-code",
-      "document-type": "ordinance",
-      "title": "San Francisco Rent Ordinance — Tenant Harassment",
-      "canonical-url": "https://www.sf.gov/information/sec-3710b-tenant-harassment",
-      "citation": {
-        "code": "SF Administrative Code",
-        "chapter": "37",
-        "section": "37.10B"
-      },
-      "topics": [
-        "harassment",
-        "retaliation"
-      ],
-      "validity": {
-        "effective-from": "2020-01-20",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
       "id": "sf-admin-37-9e",
       "jurisdiction-id": "us-ca-san-francisco",
       "publisher-id": "city-and-county-of-san-francisco",
@@ -1512,128 +2168,6 @@
       ],
       "validity": {
         "effective-from": "2026-02-09",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "sf-admin-37-15",
-      "jurisdiction-id": "us-ca-san-francisco",
-      "publisher-id": "city-and-county-of-san-francisco",
-      "collection-id": "san-francisco-administrative-code",
-      "document-type": "ordinance",
-      "title": "San Francisco Rent Ordinance — Reporting Obligations and Licensing",
-      "canonical-url": "https://www.sf.gov/information--sec-3715-reporting-obligations-licensing",
-      "citation": {
-        "code": "SF Administrative Code",
-        "chapter": "37",
-        "section": "37.15"
-      },
-      "topics": [
-        "registration",
-        "rental-fees"
-      ],
-      "validity": {
-        "effective-from": "2021-01-18",
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "al-code-35-9a-101",
-      "jurisdiction-id": "us-al",
-      "publisher-id": "alabama-legislature",
-      "collection-id": "alabama-code-title-35",
-      "document-type": "statute",
-      "title": "Alabama Uniform Residential Landlord and Tenant Act",
-      "canonical-url": "https://alison.legislature.state.al.us/code-of-alabama?section=35-9A-101",
-      "citation": {
-        "code": "Ala. Code",
-        "section": "35-9A-101"
-      },
-      "topics": [
-        "landlord-tenant"
-      ],
-      "validity": {
-        "effective-from": null,
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ak-stat-34-03-010",
-      "jurisdiction-id": "us-ak",
-      "publisher-id": "alaska-legislature",
-      "collection-id": "alaska-statutes-title-34",
-      "document-type": "statute",
-      "title": "Alaska Uniform Residential Landlord and Tenant Act",
-      "canonical-url": "https://www.akleg.gov/basis/statutes.asp?title=34",
-      "citation": {
-        "code": "Alaska Stat.",
-        "section": "34.03.010"
-      },
-      "topics": [
-        "landlord-tenant"
-      ],
-      "validity": {
-        "effective-from": null,
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "az-rev-stat-33-1301",
-      "jurisdiction-id": "us-az",
-      "publisher-id": "arizona-legislature",
-      "collection-id": "arizona-revised-statutes-title-33",
-      "document-type": "statute",
-      "title": "Arizona Residential Landlord and Tenant Act",
-      "canonical-url": "https://www.azleg.gov/arstitle/",
-      "citation": {
-        "code": "A.R.S.",
-        "section": "33-1301"
-      },
-      "topics": [
-        "landlord-tenant"
-      ],
-      "validity": {
-        "effective-from": null,
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
-      "id": "ar-code-18-17-101",
-      "jurisdiction-id": "us-ar",
-      "publisher-id": "arkansas-legislature",
-      "collection-id": "arkansas-code-title-18",
-      "document-type": "statute",
-      "title": "Arkansas Residential Landlord-Tenant Act of 2007",
-      "canonical-url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2007%2FPublic%2FACT1004.pdf",
-      "citation": {
-        "code": "Ark. Code Ann.",
-        "section": "18-17-101"
-      },
-      "topics": [
-        "landlord-tenant"
-      ],
-      "validity": {
-        "effective-from": null,
         "effective-to": null
       },
       "indexing": {
@@ -1690,30 +2224,6 @@
       }
     },
     {
-      "id": "de-code-25-5301",
-      "jurisdiction-id": "us-de",
-      "publisher-id": "delaware-general-assembly",
-      "collection-id": "delaware-code-title-25",
-      "document-type": "statute",
-      "title": "Delaware Landlord Obligations and Tenant Remedies",
-      "canonical-url": "https://delcode.delaware.gov/title25/c053/index.html",
-      "citation": {
-        "code": "25 Del. C.",
-        "section": "5301"
-      },
-      "topics": [
-        "landlord-tenant"
-      ],
-      "validity": {
-        "effective-from": null,
-        "effective-to": null
-      },
-      "indexing": {
-        "enabled": true,
-        "strategy": "single-document"
-      }
-    },
-    {
       "id": "dc-code-42-3201",
       "jurisdiction-id": "us-dc",
       "publisher-id": "council-of-the-district-of-columbia",
@@ -1738,16 +2248,88 @@
       }
     },
     {
-      "id": "in-code-32-31-1-1",
-      "jurisdiction-id": "us-in",
-      "publisher-id": "indiana-general-assembly",
-      "collection-id": "indiana-code-title-32",
+      "id": "de-code-25-5301",
+      "jurisdiction-id": "us-de",
+      "publisher-id": "delaware-general-assembly",
+      "collection-id": "delaware-code-title-25",
       "document-type": "statute",
-      "title": "Indiana Landlord-Tenant Relations",
-      "canonical-url": "https://iga.in.gov/ic/2026/Title_32/Article_31.pdf",
+      "title": "Delaware Landlord Obligations and Tenant Remedies",
+      "canonical-url": "https://delcode.delaware.gov/title25/c053/index.html",
       "citation": {
-        "code": "Ind. Code",
-        "section": "32-31-1-1"
+        "code": "25 Del. C.",
+        "section": "5301"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-fl-ch-83",
+      "jurisdiction-id": "us-fl",
+      "publisher-id": "florida-legislature",
+      "collection-id": "florida-statutes-chapter-83",
+      "document-type": "statute",
+      "title": "Florida Residential Landlord Tenant Act (Chapter 83, Part II)",
+      "canonical-url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/0083.html",
+      "citation": {
+        "code": "Fla. Stat.",
+        "section": "ch. 83"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-gu-21-48",
+      "jurisdiction-id": "us-gu",
+      "publisher-id": "guam-compiler-of-laws",
+      "collection-id": "guam-code-annotated-title-21-chapter-48",
+      "document-type": "statute",
+      "title": "Guam Landlord and Tenant Rental Act of 2018",
+      "canonical-url": "https://col.guamcourts.gov/sites/default/files/21gc048_Q.pdf",
+      "citation": {
+        "code": "21 GCA",
+        "section": "ch. 48"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-hi-hrs-521",
+      "jurisdiction-id": "us-hi",
+      "publisher-id": "hawaii-legislature",
+      "collection-id": "hawaii-revised-statutes-chapter-521",
+      "document-type": "statute",
+      "title": "Hawaii Residential Landlord-Tenant Code",
+      "canonical-url": "https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/",
+      "citation": {
+        "code": "Haw. Rev. Stat.",
+        "section": "ch. 521"
       },
       "topics": [
         "landlord-tenant"
@@ -1772,6 +2354,78 @@
       "citation": {
         "code": "Iowa Code",
         "section": "562A.1"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-id-code-55-3",
+      "jurisdiction-id": "us-id",
+      "publisher-id": "idaho-legislature",
+      "collection-id": "idaho-code-title-55-chapter-3",
+      "document-type": "statute",
+      "title": "Idaho Code Title 55, Chapter 3 (Rights and Obligations of Owners)",
+      "canonical-url": "https://legislature.idaho.gov/statutesrules/idstat/title55/t55ch3/",
+      "citation": {
+        "code": "Idaho Code",
+        "section": "tit. 55, ch. 3"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-il-765-710",
+      "jurisdiction-id": "us-il",
+      "publisher-id": "illinois-general-assembly",
+      "collection-id": "illinois-compiled-statutes-765-ilcs-710",
+      "document-type": "statute",
+      "title": "Illinois Security Deposit Return Act",
+      "canonical-url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2202&ChapterID=62",
+      "citation": {
+        "code": "765 ILCS",
+        "section": "710"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "in-code-32-31-1-1",
+      "jurisdiction-id": "us-in",
+      "publisher-id": "indiana-general-assembly",
+      "collection-id": "indiana-code-title-32",
+      "document-type": "statute",
+      "title": "Indiana Landlord-Tenant Relations",
+      "canonical-url": "https://iga.in.gov/ic/2026/Title_32/Article_31.pdf",
+      "citation": {
+        "code": "Ind. Code",
+        "section": "32-31-1-1"
       },
       "topics": [
         "landlord-tenant"
@@ -1858,6 +2512,54 @@
       }
     },
     {
+      "id": "us-ma-c-186",
+      "jurisdiction-id": "us-ma",
+      "publisher-id": "massachusetts-general-court",
+      "collection-id": "massachusetts-general-laws-chapter-186",
+      "document-type": "statute",
+      "title": "Massachusetts General Laws Chapter 186 (Estates for Years and at Will)",
+      "canonical-url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186",
+      "citation": {
+        "code": "Mass. Gen. Laws",
+        "section": "ch. 186"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-md-rp-8-101",
+      "jurisdiction-id": "us-md",
+      "publisher-id": "maryland-general-assembly",
+      "collection-id": "maryland-code-real-property-title-8",
+      "document-type": "statute",
+      "title": "Maryland Code, Real Property Title 8 (Landlord and Tenant)",
+      "canonical-url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-101&enactments=false",
+      "citation": {
+        "code": "Md. Code, Real Prop.",
+        "section": "§ 8-101"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
       "id": "me-rev-stat-14-6010-a",
       "jurisdiction-id": "us-me",
       "publisher-id": "maine-legislature",
@@ -1868,6 +2570,102 @@
       "citation": {
         "code": "14 M.R.S.",
         "section": "6010-A"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-mi-act-348-1972",
+      "jurisdiction-id": "us-mi",
+      "publisher-id": "michigan-legislature",
+      "collection-id": "michigan-compiled-laws-act-348-of-1972",
+      "document-type": "statute",
+      "title": "Michigan Landlord and Tenant Relationships Act",
+      "canonical-url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Act-348-of-1972",
+      "citation": {
+        "code": "Mich. Comp. Laws",
+        "section": "Act 348 of 1972"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-mn-504b",
+      "jurisdiction-id": "us-mn",
+      "publisher-id": "minnesota-revisor",
+      "collection-id": "minnesota-statutes-chapter-504b",
+      "document-type": "statute",
+      "title": "Minnesota Statutes Chapter 504B (Landlord and Tenant)",
+      "canonical-url": "https://www.revisor.mn.gov/statutes/cite/504B",
+      "citation": {
+        "code": "Minn. Stat.",
+        "section": "ch. 504B"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-mo-441",
+      "jurisdiction-id": "us-mo",
+      "publisher-id": "missouri-revisor",
+      "collection-id": "missouri-revised-statutes-chapter-441",
+      "document-type": "statute",
+      "title": "Missouri Revised Statutes Chapter 441 (Landlord and Tenant)",
+      "canonical-url": "https://revisor.mo.gov/main/Home.aspx?section=441",
+      "citation": {
+        "code": "Mo. Rev. Stat.",
+        "section": "ch. 441"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-mp-7-cmc-40201",
+      "jurisdiction-id": "us-mp",
+      "publisher-id": "cnmi-law-revision-commission",
+      "collection-id": "cnmi-commonwealth-code-removal-of-tenants",
+      "document-type": "statute",
+      "title": "CNMI Commonwealth Code — Removal of Tenants",
+      "canonical-url": "https://cnmilaw.gov/commonwealth-code/2233",
+      "citation": {
+        "code": "Commonwealth Code",
+        "section": "§ 40201"
       },
       "topics": [
         "landlord-tenant"
@@ -1906,6 +2704,150 @@
       }
     },
     {
+      "id": "us-nc-ch-42",
+      "jurisdiction-id": "us-nc",
+      "publisher-id": "north-carolina-general-assembly",
+      "collection-id": "north-carolina-general-statutes-chapter-42",
+      "document-type": "statute",
+      "title": "North Carolina General Statutes Chapter 42 (Landlord and Tenant)",
+      "canonical-url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_42.html",
+      "citation": {
+        "code": "N.C. Gen. Stat.",
+        "section": "ch. 42"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-nd-47-16",
+      "jurisdiction-id": "us-nd",
+      "publisher-id": "north-dakota-legislative-branch",
+      "collection-id": "north-dakota-century-code-chapter-47-16",
+      "document-type": "statute",
+      "title": "North Dakota Century Code Chapter 47-16 (Leasing of Real Property)",
+      "canonical-url": "https://ndlegis.gov/cencode/t47c16.pdf",
+      "citation": {
+        "code": "N.D. Cent. Code",
+        "section": "ch. 47-16"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-ne-76-1401",
+      "jurisdiction-id": "us-ne",
+      "publisher-id": "nebraska-legislature",
+      "collection-id": "nebraska-revised-statutes-chapter-76",
+      "document-type": "statute",
+      "title": "Nebraska Uniform Residential Landlord and Tenant Act",
+      "canonical-url": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1401",
+      "citation": {
+        "code": "Neb. Rev. Stat.",
+        "section": "§ 76-1401"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-nh-540-a",
+      "jurisdiction-id": "us-nh",
+      "publisher-id": "new-hampshire-general-court",
+      "collection-id": "new-hampshire-rsa-540-a",
+      "document-type": "statute",
+      "title": "New Hampshire RSA 540-A (Prohibited Practices and Security Deposits)",
+      "canonical-url": "https://gc.nh.gov/rsa/html/lv/540-a/540-a-mrg.htm",
+      "citation": {
+        "code": "N.H. Rev. Stat. Ann.",
+        "section": "ch. 540-A"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-nj-2a-18-53",
+      "jurisdiction-id": "us-nj",
+      "publisher-id": "new-jersey-legislature",
+      "collection-id": "new-jersey-statutes-title-2a",
+      "document-type": "statute",
+      "title": "New Jersey Anti-Eviction Act",
+      "canonical-url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=jumplink$jumplink_x=Advanced$jumplink_xsl=querylink.xsl$jumplink_d=statutes$jumplink_q=%222A%3A18-53%22",
+      "citation": {
+        "code": "N.J. Stat. Ann.",
+        "section": "§ 2A:18-53"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-nm-47-8",
+      "jurisdiction-id": "us-nm",
+      "publisher-id": "new-mexico-compilation-commission",
+      "collection-id": "new-mexico-statutes-chapter-47-article-8",
+      "document-type": "statute",
+      "title": "New Mexico Uniform Owner-Resident Relations Act",
+      "canonical-url": "https://nmonesource.com/nmos/nmsa/en/4408/1/document.do",
+      "citation": {
+        "code": "NMSA 1978",
+        "section": "§ 47-8-1"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
       "id": "nv-rev-stat-118a-010",
       "jurisdiction-id": "us-nv",
       "publisher-id": "nevada-legislature",
@@ -1930,6 +2872,198 @@
       }
     },
     {
+      "id": "us-ny-rpp-a7",
+      "jurisdiction-id": "us-ny",
+      "publisher-id": "new-york-state-senate",
+      "collection-id": "new-york-real-property-law-article-7",
+      "document-type": "statute",
+      "title": "New York Real Property Law Article 7 (Landlord and Tenant)",
+      "canonical-url": "https://www.nysenate.gov/legislation/laws/RPP/A7",
+      "citation": {
+        "code": "N.Y. Real Prop. Law",
+        "section": "art. 7"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-oh-5321",
+      "jurisdiction-id": "us-oh",
+      "publisher-id": "ohio-legislative-service-commission",
+      "collection-id": "ohio-revised-code-chapter-5321",
+      "document-type": "statute",
+      "title": "Ohio Revised Code Chapter 5321 (Landlord and Tenant)",
+      "canonical-url": "https://codes.ohio.gov/ohio-revised-code/chapter-5321",
+      "citation": {
+        "code": "Ohio Rev. Code",
+        "section": "ch. 5321"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-ok-t-41",
+      "jurisdiction-id": "us-ok",
+      "publisher-id": "oklahoma-state-courts-network",
+      "collection-id": "oklahoma-statutes-title-41",
+      "document-type": "statute",
+      "title": "Oklahoma Statutes Title 41 (Landlord and Tenant)",
+      "canonical-url": "https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST41&level=1",
+      "citation": {
+        "code": "Okla. Stat.",
+        "section": "tit. 41"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-or-90",
+      "jurisdiction-id": "us-or",
+      "publisher-id": "oregon-legislative-counsel",
+      "collection-id": "oregon-revised-statutes-chapter-90",
+      "document-type": "statute",
+      "title": "Oregon Revised Statutes Chapter 90 (Residential Landlord and Tenant)",
+      "canonical-url": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html",
+      "citation": {
+        "code": "Or. Rev. Stat.",
+        "section": "ch. 90"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-ri-34-18",
+      "jurisdiction-id": "us-ri",
+      "publisher-id": "rhode-island-general-assembly",
+      "collection-id": "rhode-island-general-laws-title-34-chapter-18",
+      "document-type": "statute",
+      "title": "Rhode Island Residential Landlord and Tenant Act",
+      "canonical-url": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/INDEX.htm",
+      "citation": {
+        "code": "R.I. Gen. Laws",
+        "section": "ch. 34-18"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-sc-27-40",
+      "jurisdiction-id": "us-sc",
+      "publisher-id": "south-carolina-legislature",
+      "collection-id": "south-carolina-code-title-27-chapter-40",
+      "document-type": "statute",
+      "title": "South Carolina Residential Landlord and Tenant Act",
+      "canonical-url": "https://www.scstatehouse.gov/code/t27c040.php",
+      "citation": {
+        "code": "S.C. Code",
+        "section": "ch. 27-40"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-sd-43-32",
+      "jurisdiction-id": "us-sd",
+      "publisher-id": "south-dakota-legislature",
+      "collection-id": "south-dakota-codified-laws-chapter-43-32",
+      "document-type": "statute",
+      "title": "South Dakota Codified Laws Chapter 43-32 (Lease of Real Property)",
+      "canonical-url": "https://sdlegislature.gov/api/Statutes/43-32-1.html?all=true",
+      "citation": {
+        "code": "S.D. Codified Laws",
+        "section": "ch. 43-32"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-tx-pr-92",
+      "jurisdiction-id": "us-tx",
+      "publisher-id": "texas-legislature",
+      "collection-id": "texas-property-code-chapter-92",
+      "document-type": "statute",
+      "title": "Texas Property Code Chapter 92 (Residential Tenancies)",
+      "canonical-url": "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm",
+      "citation": {
+        "code": "Tex. Prop. Code",
+        "section": "ch. 92"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
       "id": "ut-code-57-22-1",
       "jurisdiction-id": "us-ut",
       "publisher-id": "utah-legislature",
@@ -1940,6 +3074,126 @@
       "citation": {
         "code": "Utah Code",
         "section": "57-22-1"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-va-55-1-12",
+      "jurisdiction-id": "us-va",
+      "publisher-id": "virginia-legislative-information-system",
+      "collection-id": "virginia-code-title-55-1-chapter-12",
+      "document-type": "statute",
+      "title": "Virginia Residential Landlord and Tenant Act",
+      "canonical-url": "https://law.lis.virginia.gov/vacode/title55.1/chapter12/",
+      "citation": {
+        "code": "Va. Code",
+        "section": "§ 55.1-1200"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-vt-9-137",
+      "jurisdiction-id": "us-vt",
+      "publisher-id": "vermont-general-assembly",
+      "collection-id": "vermont-statutes-title-9-chapter-137",
+      "document-type": "statute",
+      "title": "Vermont Statutes Title 9, Chapter 137 (Residential Rental Agreements)",
+      "canonical-url": "https://legislature.vermont.gov/statutes/fullchapter/09/137",
+      "citation": {
+        "code": "9 V.S.A.",
+        "section": "ch. 137"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-wa-59-18",
+      "jurisdiction-id": "us-wa",
+      "publisher-id": "washington-state-legislature",
+      "collection-id": "washington-revised-code-chapter-59-18",
+      "document-type": "statute",
+      "title": "Washington Residential Landlord-Tenant Act",
+      "canonical-url": "https://app.leg.wa.gov/rcw/default.aspx?cite=59.18",
+      "citation": {
+        "code": "Wash. Rev. Code",
+        "section": "ch. 59.18"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-wi-704",
+      "jurisdiction-id": "us-wi",
+      "publisher-id": "wisconsin-legislature",
+      "collection-id": "wisconsin-statutes-chapter-704",
+      "document-type": "statute",
+      "title": "Wisconsin Statutes Chapter 704 (Landlord and Tenant)",
+      "canonical-url": "https://docs.legis.wisconsin.gov/statutes/statutes/704",
+      "citation": {
+        "code": "Wis. Stat.",
+        "section": "ch. 704"
+      },
+      "topics": [
+        "landlord-tenant"
+      ],
+      "validity": {
+        "effective-from": null,
+        "effective-to": null
+      },
+      "indexing": {
+        "enabled": true,
+        "strategy": "single-document"
+      }
+    },
+    {
+      "id": "us-wv-37-6",
+      "jurisdiction-id": "us-wv",
+      "publisher-id": "west-virginia-legislature",
+      "collection-id": "west-virginia-code-chapter-37-article-6",
+      "document-type": "statute",
+      "title": "West Virginia Code Chapter 37, Article 6 (Landlord and Tenant)",
+      "canonical-url": "https://code.wvlegislature.gov/37-6/",
+      "citation": {
+        "code": "W. Va. Code",
+        "section": "ch. 37, art. 6"
       },
       "topics": [
         "landlord-tenant"
